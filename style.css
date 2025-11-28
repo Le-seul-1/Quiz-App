@@ -1,0 +1,112 @@
+/* 1. Configuration globale de la page */
+body {
+    font-family: 'Verdana', 'Arial', sans-serif; /* Police ronde et lisible */
+    background-color: #f7f7f7; /* Gris très clair pour le fond */
+    color: #3c3c3c; /* Texte gris foncé (plus doux que le noir pur) */
+    display: flex;
+    justify-content: center; /* Centre tout horizontalement */
+    align-items: center; /* Centre tout verticalement si possible */
+    min-height: 100vh; /* Prend toute la hauteur de l'écran */
+    margin: 0;
+    flex-direction: column;
+}
+
+h1 {
+    text-align: center;
+    color: #58CC02; /* Le Vert Duolingo pour le titre */
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+/* 2. La carte du Quiz (Le conteneur blanc) */
+.Container-quiz {
+    background-color: white;
+    width: 100%;
+    max-width: 500px; /* Pas trop large, comme sur mobile */
+    padding: 30px;
+    border-radius: 20px; /* Coins très arrondis */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Petite ombre douce */
+    text-align: center;
+}
+
+/* La question */
+.question {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+    color: #4b4b4b;
+}
+
+/* 3. Les boutons des options (Réponses) */
+.Option-container button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #4b4b4b;
+    background-color: white;
+    
+    /* Le style "Bouton 3D" */
+    border: 2px solid #e5e5e5; /* Bordure grise claire */
+    border-bottom: 4px solid #e5e5e5; /* Bordure du bas plus épaisse pour l'effet 3D */
+    border-radius: 15px; /* Coins arrondis */
+    cursor: pointer;
+    transition: all 0.1s; /* Animation rapide */
+}
+
+/* Effet au survol de la souris */
+.Option-container button:hover:not([disabled]) {
+    background-color: #f0f0f0;
+    border-color: #dcdcdc;
+    transform: translateY(2px); /* Le bouton s'enfonce un peu */
+}
+
+/* 4. Les états Correct / Incorrect */
+
+/* VRAI : Vert Duolingo */
+.Option-container button.correct {
+    background-color: #d7ffb8; /* Fond vert très clair */
+    border-color: #58CC02; /* Bordure vert vif */
+    color: #58CC02;
+}
+
+/* FAUX : Rouge Duolingo */
+.Option-container button.incorrect {
+    background-color: #ffdfe0; /* Fond rouge très clair */
+    border-color: #ff4b4b; /* Bordure rouge vif */
+    color: #ff4b4b;
+}
+
+/* 5. Le bouton "Suivant" / "Recommencer" */
+.next {
+    background-color: #58CC02; /* Fond VERT */
+    color: white;
+    border: none;
+    
+    /* Effet 3D vert plus foncé */
+    border-bottom: 4px solid #46a302; 
+    
+    padding: 15px 30px;
+    width: 100%;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: transform 0.1s;
+}
+
+.next:hover {
+    background-color: #61e002; /* Un peu plus clair au survol */
+    transform: translateY(2px); /* Petit effet de clic */
+}
+
+/* Pour le bouton recommencer à la fin */
+.Score-page {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #3c3c3c;
+    margin-bottom: 20px;
+}
